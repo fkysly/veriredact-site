@@ -1,0 +1,14 @@
+{
+  "name": "veriredact",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "veriredact.app", "custom_domain": true },
+    { "pattern": "www.veriredact.app", "custom_domain": true }
+  ],
+  "workers_dev": false
+}

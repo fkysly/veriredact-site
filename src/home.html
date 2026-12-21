@@ -5,8 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>VeriRedact — Offline PDF Redaction &amp; Bates Numbering Software for Mac</title>
   <meta name="description" content="True physical PDF redaction and continuous batch Bates stamping software for macOS. 100% offline with zero network entitlements, physical pixel deletion, and fail-closed post-export self-audit. $59.99 one-time — no subscription.">
+  <link rel="canonical" href="https://veriredact.app/">
+  <meta property="og:title" content="VeriRedact — Offline PDF Redaction &amp; Bates Numbering for Mac">
+  <meta property="og:image" content="https://veriredact.app/assets/shot-audit.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="keywords" content="bates stamping software, bates numbering software, pdf redaction software, redact pdf mac, offline pdf redaction, physical pdf redaction">
-  <link rel="icon" type="image/png" href="assets/appicon.png">
+  <link rel="icon" type="image/png" href="/assets/appicon.png">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -20,7 +24,8 @@
       "priceCurrency": "USD"
     },
     "downloadUrl": "https://apps.apple.com/app/id6850091186",
-    "description": "100% offline macOS software for true physical PDF redaction, metadata stripping, continuous multi-file Bates numbering, and fail-closed post-export zero-leak self-audit."
+    "url": "https://veriredact.app/",
+    "description": "100% offline macOS software for true physical PDF redaction, metadata stripping, continuous multi-file Bates numbering, and an export self-check that blocks the file if residual text is found."
   }
   </script>
   <style>
@@ -129,18 +134,23 @@
     .metric strong { display: block; font-size: 24px; color: #34d399; }
     .metric span { font-size: 13px; color: var(--muted); }
     footer { padding: 36px 0 56px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px; }
+    .related{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;list-style:none}
+    .related li a{display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px;color:var(--text);font-weight:600;font-size:15px;transition:border-color .15s ease}
+    .related li a:hover{border-color:var(--accent)}
+    .related li a:active{transform:scale(.99)}
+    .related li a span{display:block;color:var(--muted);font-weight:400;font-size:13px;margin-top:4px}
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <a class="brand" href="index.html"><img src="assets/appicon.png" alt="VeriRedact Mac App Icon"> VeriRedact</a>
+      <a class="brand" href="/"><img src="/assets/appicon.png" alt="VeriRedact Mac App Icon"> VeriRedact</a>
       <nav>
-        <a href="redact-pdf-mac-offline.html">PDF Redaction</a>
-        <a href="bates-stamping-software-mac.html">Bates Stamping</a>
-        <a href="#benchmark">Stress Audit</a>
+        <a href="/redact-pdf-mac-offline">PDF Redaction</a>
+        <a href="/bates-stamping-software-mac">Bates Stamping</a>
+        <a href="/guides">Guides</a>
         <a href="#pricing">Pricing</a>
-        <a href="privacy.html">Privacy &amp; Support</a>
+        <a href="/privacy">Privacy &amp; Support</a>
       </nav>
     </header>
 
@@ -153,29 +163,29 @@
       </p>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://apps.apple.com/app/id6850091186">Download on Mac App Store</a>
-        <a class="btn btn-secondary" href="#benchmark">View 24-File Zero-Leak Audit</a>
+        <a class="btn btn-secondary" href="#benchmark">See the 24-file test results</a>
       </div>
-      <p class="sub-cta">macOS 14 Sonoma &amp; later · Apple Silicon &amp; Intel Universal · Free watermarked sample export included</p>
+      <p class="sub-cta">macOS 14 Sonoma &amp; later · Apple Silicon &amp; Intel Universal · Free download · first 5 pages export free</p>
 
       <div class="shots">
         <div class="shot-card">
-          <img src="assets/shot-review.jpg" alt="VeriRedact offline PII auto-scan and manual redaction review">
+          <img src="/assets/shot-review.jpg" alt="VeriRedact offline PII auto-scan and manual redaction review">
           <div class="cap">
             <h3>1. Auto-Detect PII &amp; Drag-to-Redact</h3>
             <p>Scan SSNs, emails, phones, card numbers, names, and custom keywords locally on your Mac.</p>
           </div>
         </div>
         <div class="shot-card">
-          <img src="assets/shot-bates.jpg" alt="VeriRedact continuous Bates numbering live preview on macOS">
+          <img src="/assets/shot-bates.jpg" alt="VeriRedact continuous Bates numbering live preview on macOS">
           <div class="cap">
             <h3>2. Live Blackout &amp; Bates Preview</h3>
-            <p>Configure prefix, suffix, zero-padded digits, 6 header/footer placements, and skip cover sheet.</p>
+            <p>Configure prefix, suffix, zero-padded digits, corner placement, and continuous numbering across files.</p>
           </div>
         </div>
         <div class="shot-card">
-          <img src="assets/shot-audit.jpg" alt="VeriRedact fail-closed post-export zero-leak self-audit shield">
+          <img src="/assets/shot-audit.jpg" alt="VeriRedact export self-check report">
           <div class="cap">
-            <h3>3. Fail-Closed Zero-Leak Audit</h3>
+            <h3>3. Fail-Closed Export Self-Check</h3>
             <p>Automatically scans exported text, compressed streams, metadata, annotations, JS, and outlines.</p>
           </div>
         </div>
@@ -202,7 +212,7 @@
           <tr>
             <td>Raw PDF &amp; FlateDecode compressed streams</td>
             <td class="bad">✗ Sensitive bytes intact</td>
-            <td class="ok">✓ Verified 0 byte leaks</td>
+            <td class="ok">✓ No residual text found in testing</td>
           </tr>
           <tr>
             <td>Author, Title, Keywords &amp; XMP metadata</td>
@@ -236,18 +246,18 @@
 
     <section id="pricing" class="section">
       <h2>Simple Pricing. Zero Subscriptions.</h2>
-      <p class="section-lead">Skip $240/year cloud PDF subscriptions. Download VeriRedact free to audit our zero-leak engine on a watermarked sample, then unlock lifetime clean &amp; batch export once.</p>
+      <p class="section-lead">Skip $240/year cloud PDF subscriptions. Download VeriRedact free, try it on your own files and export the first 5 pages, then unlock unlimited pages and batch export once.</p>
       <div class="pricing-box">
         <div>
           <div class="price-note">VERIREDACT PRO · ONE-TIME LIFETIME UNLOCK</div>
           <div class="price-tag">$59.99</div>
           <p style="color:var(--muted); margin-top:10px; margin-bottom:18px;">
-            Free download includes full workspace, local PII auto-scan, manual boxes, Bates preview, and watermarked sample export with live self-audit.
+            Free download includes full workspace, local PII auto-scan, manual boxes, Bates preview, and export of the first 5 pages free.
           </p>
           <a class="btn btn-primary" href="https://apps.apple.com/app/id6850091186">Get VeriRedact on Mac App Store</a>
         </div>
         <ul class="check">
-          <li>Watermark-free 300 DPI physical PDF redaction</li>
+          <li>Unlimited-page 300 DPI physical PDF redaction</li>
           <li>Multi-file continuous Bates stamping across batches</li>
           <li>Fail-closed post-export audit reports (.txt)</li>
           <li>Password-protected PDF unlock &amp; rotated page normalization</li>
@@ -257,12 +267,18 @@
       </div>
     </section>
 
+    <section id="guides" class="section">
+      <h2>Guides</h2>
+      <p class="section-lead">How to redact PDFs properly and Bates-number productions.</p>
+      <ul class="related"><!--GUIDES--></ul>
+    </section>
+
     <footer>
       <div>© 2026 Tianyi Ma · VeriRedact for macOS</div>
       <div>
-        <a href="bates-stamping-software-mac.html">Bates Stamping for Mac</a> ·
-        <a href="redact-pdf-mac-offline.html">Offline PDF Redaction</a> ·
-        <a href="privacy.html">Privacy &amp; Support</a>
+        <a href="/bates-stamping-software-mac">Bates Stamping for Mac</a> ·
+        <a href="/redact-pdf-mac-offline">Offline PDF Redaction</a> ·
+        <a href="/privacy">Privacy &amp; Support</a>
       </div>
     </footer>
   </div>
