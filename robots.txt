@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fkysly.github.io/veriredact-site/sitemap.xml

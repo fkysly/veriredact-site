@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VeriRedact — Offline PDF Redaction &amp; Bates Numbering Software for Mac</title>
+  <meta name="description" content="True physical PDF redaction and continuous batch Bates stamping software for macOS. 100% offline with zero network entitlements, physical pixel deletion, and fail-closed post-export self-audit. $59.99 one-time — no subscription.">
+  <meta name="keywords" content="bates stamping software, bates numbering software, pdf redaction software, redact pdf mac, offline pdf redaction, physical pdf redaction">
+  <link rel="icon" type="image/png" href="assets/appicon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "VeriRedact: PDF Redact & Bates",
+    "operatingSystem": "macOS 14.0+",
+    "applicationCategory": "BusinessApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "59.99",
+      "priceCurrency": "USD"
+    },
+    "downloadUrl": "https://apps.apple.com/app/id6850091186",
+    "description": "100% offline macOS software for true physical PDF redaction, metadata stripping, continuous multi-file Bates numbering, and fail-closed post-export zero-leak self-audit."
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --border: rgba(148, 163, 184, 0.18);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #10b981;
+      --danger: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top center, #172554 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    .container { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
+    header {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .brand { font-weight: 700; font-size: 19px; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; color: var(--text); }
+    .brand img { width: 30px; height: 30px; border-radius: 7px; }
+    nav { display: flex; gap: 20px; font-size: 14px; flex-wrap: wrap; }
+    nav a { color: var(--muted); }
+    nav a:hover { color: var(--text); }
+    .hero { padding: 64px 0 48px; text-align: center; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #6ee7b7; font-size: 13px; font-weight: 600; margin-bottom: 20px;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 52px);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      max-width: 820px;
+      margin: 0 auto 18px;
+    }
+    .subtitle { font-size: 18px; color: var(--muted); max-width: 700px; margin: 0 auto 30px; }
+    .cta-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 14px 26px; border-radius: 10px; font-weight: 600; font-size: 15px;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+    .btn-primary { background: var(--accent); color: #022c22; }
+    .btn-primary:hover { background: #34d399; transform: translateY(-1px); }
+    .btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    .btn-secondary:hover { background: #293548; }
+    .sub-cta { margin-top: 14px; font-size: 13px; color: var(--muted); }
+    .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; margin: 44px 0 24px; }
+    .shot-card {
+      background: rgba(17, 24, 39, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      text-align: left;
+    }
+    .shot-card img { width: 100%; display: block; border-bottom: 1px solid var(--border); }
+    .shot-card .cap { padding: 14px 16px; }
+    .shot-card h3 { font-size: 15px; margin-bottom: 4px; }
+    .shot-card p { font-size: 13px; color: var(--muted); }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin: 32px 0; }
+    .card { background: rgba(17, 24, 39, 0.85); border: 1px solid var(--border); border-radius: 14px; padding: 24px; }
+    .card h3 { font-size: 17px; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); }
+    .section { padding: 48px 0; border-top: 1px solid var(--border); }
+    .section h2 { font-size: 28px; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .section-lead { color: var(--muted); margin-bottom: 24px; max-width: 720px; }
+    table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: 12px; overflow: hidden; border: 1px solid var(--border); }
+    th, td { padding: 13px 16px; text-align: left; border-bottom: 1px solid var(--border); font-size: 14px; }
+    th { background: var(--surface-2); font-weight: 600; }
+    .ok { color: #34d399; font-weight: 600; }
+    .bad { color: #f87171; font-weight: 600; }
+    .pricing-box {
+      background: linear-gradient(145deg, rgba(16, 185, 129, 0.12), rgba(17, 24, 39, 0.95));
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      border-radius: 18px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+    @media (max-width: 760px) { .pricing-box { grid-template-columns: 1fr; } }
+    .price-tag { font-size: 46px; font-weight: 800; letter-spacing: -0.03em; }
+    .price-note { color: #6ee7b7; font-weight: 600; font-size: 14px; margin-bottom: 12px; }
+    ul.check { list-style: none; display: grid; gap: 10px; }
+    ul.check li { font-size: 14px; color: #e2e8f0; padding-left: 22px; position: relative; }
+    ul.check li::before { content: "✓"; color: var(--accent); position: absolute; left: 0; font-weight: 700; }
+    .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-top: 20px; }
+    .metric { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .metric strong { display: block; font-size: 24px; color: #34d399; }
+    .metric span { font-size: 13px; color: var(--muted); }
+    footer { padding: 36px 0 56px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html"><img src="assets/appicon.png" alt="VeriRedact Mac App Icon"> VeriRedact</a>
+      <nav>
+        <a href="redact-pdf-mac-offline.html">PDF Redaction</a>
+        <a href="bates-stamping-software-mac.html">Bates Stamping</a>
+        <a href="#benchmark">Stress Audit</a>
+        <a href="#pricing">Pricing</a>
+        <a href="privacy.html">Privacy &amp; Support</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="badge">● 100% Offline macOS App · Zero Network Entitlements</div>
+      <h1>True Offline PDF Redaction &amp; Bates Numbering for Mac</h1>
+      <p class="subtitle">
+        Physically delete sensitive text, metadata, annotations, JavaScript, attachments, and bookmarks—never fake black boxes.
+        Stamp continuous Bates numbers across discovery folders. Pay <strong>$59.99 once</strong>, no Adobe subscription.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6850091186">Download on Mac App Store</a>
+        <a class="btn btn-secondary" href="#benchmark">View 24-File Zero-Leak Audit</a>
+      </div>
+      <p class="sub-cta">macOS 14 Sonoma &amp; later · Apple Silicon &amp; Intel Universal · Free watermarked sample export included</p>
+
+      <div class="shots">
+        <div class="shot-card">
+          <img src="assets/shot-review.jpg" alt="VeriRedact offline PII auto-scan and manual redaction review">
+          <div class="cap">
+            <h3>1. Auto-Detect PII &amp; Drag-to-Redact</h3>
+            <p>Scan SSNs, emails, phones, card numbers, names, and custom keywords locally on your Mac.</p>
+          </div>
+        </div>
+        <div class="shot-card">
+          <img src="assets/shot-bates.jpg" alt="VeriRedact continuous Bates numbering live preview on macOS">
+          <div class="cap">
+            <h3>2. Live Blackout &amp; Bates Preview</h3>
+            <p>Configure prefix, suffix, zero-padded digits, 6 header/footer placements, and skip cover sheet.</p>
+          </div>
+        </div>
+        <div class="shot-card">
+          <img src="assets/shot-audit.jpg" alt="VeriRedact fail-closed post-export zero-leak self-audit shield">
+          <div class="cap">
+            <h3>3. Fail-Closed Zero-Leak Audit</h3>
+            <p>Automatically scans exported text, compressed streams, metadata, annotations, JS, and outlines.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="true-redaction" class="section">
+      <h2>Why Black Boxes Fail (and What VeriRedact Actually Deletes)</h2>
+      <p class="section-lead">Drawing a black rectangle in standard PDF viewers leaves the underlying text copyable and readable inside raw PDF streams. VeriRedact destroys redacted content at the pixel and binary level, and aborts export if any residual check fails.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Binary &amp; Structure Check</th>
+            <th>Standard Black-Box Overlay</th>
+            <th>VeriRedact Physical Engine</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Copy-paste / Select text underneath</td>
+            <td class="bad">✗ Text still copyable</td>
+            <td class="ok">✓ 0 characters remaining</td>
+          </tr>
+          <tr>
+            <td>Raw PDF &amp; FlateDecode compressed streams</td>
+            <td class="bad">✗ Sensitive bytes intact</td>
+            <td class="ok">✓ Verified 0 byte leaks</td>
+          </tr>
+          <tr>
+            <td>Author, Title, Keywords &amp; XMP metadata</td>
+            <td class="bad">✗ Preserved in file header</td>
+            <td class="ok">✓ Stripped automatically</td>
+          </tr>
+          <tr>
+            <td>Annotations, AcroForms, JavaScript, OCGs, attachments &amp; bookmarks</td>
+            <td class="bad">✗ Hidden objects remain</td>
+            <td class="ok">✓ Eliminated on rebuild</td>
+          </tr>
+          <tr>
+            <td>Network transmission / cloud upload</td>
+            <td class="bad">✗ Web tools upload files to servers</td>
+            <td class="ok">✓ macOS App Sandbox omits all network entitlements</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="benchmark" class="section">
+      <h2>Measured 24-Sample Complex PDF &amp; 500-Page 300 DPI Audit</h2>
+      <p class="section-lead">Every release build is tested across 24 complex PDFs (scans, AcroForms, AES-256/128 password-protected PDFs, embedded attachments &amp; OCG layers, 500+ page bundles, vertical/CJK text, 90°/180°/270° rotated pages, and embedded JavaScript) and cross-verified externally with <code>pdftotext</code>, <code>qpdf --qdf --object-streams=disable</code>, and <code>grep</code>.</p>
+      <div class="metrics">
+        <div class="metric"><strong>24 / 24</strong><span>Complex PDFs · 0 leaks across 3 external tools</span></div>
+        <div class="metric"><strong>15.02 sec</strong><span>520-page 300 DPI full physical rebuild</span></div>
+        <div class="metric"><strong>96.55 MB</strong><span>Compact 520-page 300 DPI DCTDecode output</span></div>
+        <div class="metric"><strong>277 MB</strong><span>Peak RAM on 520-page streaming export</span></div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <h2>Simple Pricing. Zero Subscriptions.</h2>
+      <p class="section-lead">Skip $240/year cloud PDF subscriptions. Download VeriRedact free to audit our zero-leak engine on a watermarked sample, then unlock lifetime clean &amp; batch export once.</p>
+      <div class="pricing-box">
+        <div>
+          <div class="price-note">VERIREDACT PRO · ONE-TIME LIFETIME UNLOCK</div>
+          <div class="price-tag">$59.99</div>
+          <p style="color:var(--muted); margin-top:10px; margin-bottom:18px;">
+            Free download includes full workspace, local PII auto-scan, manual boxes, Bates preview, and watermarked sample export with live self-audit.
+          </p>
+          <a class="btn btn-primary" href="https://apps.apple.com/app/id6850091186">Get VeriRedact on Mac App Store</a>
+        </div>
+        <ul class="check">
+          <li>Watermark-free 300 DPI physical PDF redaction</li>
+          <li>Multi-file continuous Bates stamping across batches</li>
+          <li>Fail-closed post-export audit reports (.txt)</li>
+          <li>Password-protected PDF unlock &amp; rotated page normalization</li>
+          <li>Optional post-redaction offline Apple Vision OCR &amp; Compact Mode</li>
+          <li>Apple Family Sharing included · No recurring fees</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <div>© 2026 Tianyi Ma · VeriRedact for macOS</div>
+      <div>
+        <a href="bates-stamping-software-mac.html">Bates Stamping for Mac</a> ·
+        <a href="redact-pdf-mac-offline.html">Offline PDF Redaction</a> ·
+        <a href="privacy.html">Privacy &amp; Support</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
