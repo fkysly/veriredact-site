@@ -12,10 +12,15 @@ export default {
 <li><strong>Pages are rebuilt, not covered.</strong> Each page you redact is rasterized at 300 DPI, the marked areas are filled with solid black pixels, and a new PDF page is built from that image. The original text on that page is not carried over, so it cannot be selected, copied, or extracted.</li>
 <li><strong>Hidden data is removed.</strong> Export clears document metadata (Info dictionary and XMP), form fields (AcroForm), JavaScript, embedded file attachments, and hidden layers (optional content groups).</li>
 <li><strong>Export is fail-closed.</strong> Before writing the file, VeriRedact re-checks the redacted areas. If any residual text is detected, export is blocked and no file is written. You can attach a local verification report to the output.</li>
+<li><strong>Find what to redact.</strong> A local scan flags Social Security numbers, email addresses, phone numbers, card numbers (Luhn-checked) and personal names (Apple's on-device language tagging), plus your own keywords — for one file or the whole batch. You review and adjust every box.</li>
 <li><strong>Real-world PDFs.</strong> Rotated pages (90°, 180°, 270°) are handled, and password-protected PDFs can be unlocked locally with the password.</li>
 </ul>
 <h2>The trade-off you should know about</h2>
-<p>Because redacted pages are rebuilt as images, the remaining text on those pages is no longer selectable or searchable unless you run OCR afterward. Pages you don't redact keep their text. For most productions, filings and record requests this is the expected behavior — it is the same reason the result is safe.</p>
+<p>Rebuilding a page from an image is what makes the redaction safe, but it also turns the rest of that page into an image. VeriRedact gives you two options:</p>
+<ul>
+<li><strong>Compact Mode (redacted pages only):</strong> only pages that contain redactions are rebuilt; untouched pages keep their original text and the file stays small.</li>
+<li><strong>Rebuild searchable text (offline OCR):</strong> after the redacted areas are already solid black pixels, Apple Vision OCR runs on your Mac to add a searchable text layer back — so there is nothing under the black boxes to recognize.</li>
+</ul>
 <h2>Measured on real files</h2>
 <div class="table-wrap"><table>
 <tr><th>Test</th><th>Result</th></tr>
@@ -28,7 +33,7 @@ export default {
   faq: [
     ["Does VeriRedact need an internet connection?", "No. The app has no network entitlements in its macOS sandbox, so all processing happens on your Mac."],
     ["Can someone undo a VeriRedact redaction?", "Redacted pages are rebuilt from a 300 DPI image with the marked areas blacked out, and the original text on those pages is not copied into the new file. There is no hidden layer to remove. Export is blocked if residual text is detected."],
-    ["Is it free?", "The download is free and lets you preview, try redaction, and export the first 5 pages. Pro is a $59.99 one-time purchase for unlimited pages, batch processing, full Bates numbering and verification reports."],
+    ["Is it free?", "The download is free and includes the full workspace, local PII scan, manual redaction, Bates preview and a watermarked sample export. Pro is a $59.99 one-time purchase for watermark-free export, batch processing, multi-file Bates numbering and verification reports."],
     ["Which Macs are supported?", "macOS 14.0 or later, on both Apple silicon and Intel Macs."],
   ],
 };

@@ -30,7 +30,7 @@ export default {
 <ol>
 <li>Copy the records into a working folder; keep originals unchanged.</li>
 <li>Review every page, including headers, footers, labels and barcodes.</li>
-<li>Redact with a tool that removes content — VeriRedact rebuilds redacted pages from a 300 DPI image, which also removes any OCR text layer on those pages.</li>
+<li>Redact with a tool that removes content — VeriRedact rebuilds redacted pages from a 300 DPI image, which also removes any old OCR text layer on those pages. If you need searchable output, the optional offline OCR runs only after the redacted areas are solid black.</li>
 <li>Export: metadata, form fields, scripts, attachments and hidden layers are cleared, and export is blocked if residual text is found in redacted areas.</li>
 <li>Rename the output file so the name carries no identifiers.</li>
 <li>Run the <a href="/how-to-check-pdf-redaction">verification tests</a> before sending.</li>

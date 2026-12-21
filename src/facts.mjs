@@ -16,6 +16,6 @@ export const SITE = {
 };
 
 export const FREE_TIER =
-  "Free to download: full preview, try redaction, and export the first 5 pages free.";
+  "Free to download: full workspace, local PII scan, manual redaction, Bates preview, and watermarked sample export.";
 export const PRO_TIER =
-  "Pro is a $59.99 one-time in-app purchase (no subscription, Family Sharing supported) that unlocks unlimited pages, batch processing of multiple PDFs, full Bates numbering, and verification reports.";
+  "Pro is a $59.99 one-time in-app purchase (no subscription, Family Sharing supported) that unlocks watermark-free export, batch processing of multiple PDFs, multi-file Bates numbering, and verification reports.";

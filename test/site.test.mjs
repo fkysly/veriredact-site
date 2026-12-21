@@ -15,13 +15,20 @@ test("no ad code or publisher ids (footprint)", () => {
   assert.ok(!existsSync("dist/ads.txt"));
 });
 
-test("pricing facts match Build 2 (no stale watermark/6-position copy)", () => {
+test("product facts match Build 2 source (watermarked free sample, 6 Bates positions)", () => {
   for (const f of html) {
     const s = read(f);
-    assert.ok(!/watermark/i.test(s), f + " mentions watermark");
-    assert.ok(!/6 (corner )?positions|6 header/i.test(s), f + " mentions 6 positions");
+    assert.ok(!/first 5 pages|5 pages free/i.test(s), f + " mentions a 5-page free limit");
+    assert.ok(!/corner placement|four corners/i.test(s), f + " describes Bates placement as corners only");
     assert.ok(!/\$\d+(\.\d+)?/.test(s.replace(/\$59\.99|\$240/g, "")), f + " unexpected price");
   }
+  const bates = read("bates-stamping-software-mac.html");
+  assert.match(bates, /6 positions/);
+  assert.match(bates, /[Ss]kip (the )?first page/);
+  const redact = read("redact-pdf-mac-offline.html");
+  assert.match(redact, /watermarked sample/i);
+  assert.match(redact, /OCR/);
+  assert.match(redact, /Compact Mode/);
 });
 
 test("every internal link resolves to a built page or asset", () => {

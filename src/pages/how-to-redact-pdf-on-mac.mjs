@@ -22,11 +22,11 @@ export default {
 <h2>Option 3: VeriRedact (one-time, offline)</h2>
 <ol>
 <li>Open one or more PDFs (password-protected files can be unlocked locally).</li>
-<li>Mark the areas to redact and review each page.</li>
-<li>Optionally set up Bates numbering — prefix, suffix, padding, corner, continuous across files.</li>
+<li>Run the local PII scan (SSNs, emails, phone and card numbers, names, your keywords) and add or adjust boxes by hand.</li>
+<li>Optionally set up Bates numbering — prefix, suffix, padding, 6 positions, skip a cover sheet, continuous across files.</li>
 <li>Export. Redacted pages are rebuilt from a 300 DPI image, hidden data is removed, and export is blocked if residual text is found.</li>
 </ol>
-<p><strong>Good for:</strong> productions, repeated work, sensitive files that shouldn't touch the internet. <strong>Limits:</strong> Mac only (macOS 14+); redacted pages become images.</p>
+<p><strong>Good for:</strong> productions, repeated work, sensitive files that shouldn't touch the internet. <strong>Limits:</strong> Mac only (macOS 14+); redacted pages become images (Compact Mode and optional offline OCR soften this).</p>
 <h2>Side-by-side</h2>
 <div class="table-wrap"><table>
 <tr><th></th><th>Preview</th><th>Acrobat Pro</th><th>VeriRedact</th></tr>

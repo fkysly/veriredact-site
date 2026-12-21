@@ -87,7 +87,7 @@ function renderPage(p) {
         .join("")}</ul>`
     : "";
   const cta = p.cta === false ? "" : `<div class="cta"><h2>Redact and Bates-number PDFs offline on your Mac</h2>
-<p>VeriRedact runs entirely on your Mac with no network access. Free to download — preview, try redaction, and export the first 5 pages free. Pro is ${SITE.price} once, no subscription.</p>
+<p>VeriRedact runs entirely on your Mac with no network access. Free to download — scan, redact and preview everything, then export a watermarked sample to check the result. Pro is ${SITE.price} once, no subscription.</p>
 <a class="btn" href="${SITE.appStore}">Get VeriRedact on the Mac App Store</a></div>`;
   const body = `${crumbs}<h1>${esc(p.h1)}</h1>
 ${p.lead ? `<p class="lead">${p.lead}</p>` : ""}

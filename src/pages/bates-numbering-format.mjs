@@ -33,7 +33,7 @@ export default {
 <li>Watch rotated (landscape) pages: the stamp should land in the same corner of the page as it's read.</li>
 </ul>
 <h2>Redact first, then number</h2>
-<p>Bates numbers identify the pages as produced, so apply redactions first and number the final pages — or do both in one pass. VeriRedact can redact and Bates-number in the same offline workflow, with custom prefix and suffix, padding, corner placement and continuous numbering across files.</p>`,
+<p>Bates numbers identify the pages as produced, so apply redactions first and number the final pages — or do both in one pass. VeriRedact can redact and Bates-number in the same offline workflow, with custom prefix and suffix, padding, 6 stamp positions, cover-sheet skipping and continuous numbering across files.</p>`,
   faq: [
     ["What does a Bates number look like?", "Usually a short prefix plus a zero-padded number, like ABC000123. An optional suffix can mark a category."],
     ["How many digits should a Bates number have?", "Six digits covers up to 999,999 pages and suits most matters; use seven or eight for very large productions. Follow your ESI protocol if it specifies a width."],

@@ -41,7 +41,7 @@ grep -a -i "word-you-removed" inspect.pdf</code></pre>
 <div class="note"><p><strong>How VeriRedact handles this:</strong> before writing the file, it re-checks the redacted areas and blocks the export if residual text is found, and it can attach a local verification report. The developer cross-checks every release against 24 complex sample PDFs using <code>pdftotext</code> and <code>qpdf</code>. Running the tests above yourself is still good practice.</p></div>`,
   faq: [
     ["What does pdftotext do?", "It's a free command-line tool from the Poppler project that extracts all text from a PDF's text layer. If a redacted word shows up in its output, the word is still in the file."],
-    ["My redacted page is now an image — is that normal?", "With tools that rebuild the page from an image (as VeriRedact does), yes. The text you didn't redact on that page also becomes an image unless you run OCR."],
+    ["My redacted page is now an image — is that normal?", "With tools that rebuild the page from an image (as VeriRedact does), yes. The rest of that page becomes an image too. VeriRedact can add a searchable OCR text layer back after the redacted areas are blacked out, and Compact Mode leaves pages without redactions untouched."],
     ["Can a scanned document leak?", "If it was scanned from paper with no text layer, copy and search tests usually return nothing. Check for OCR layers added by the scanner and for metadata."],
   ],
 };
